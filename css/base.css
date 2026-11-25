@@ -93,6 +93,8 @@ header {
   text-align: right;
 }
 
+/* Galeria*/
+
 .galeria {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
