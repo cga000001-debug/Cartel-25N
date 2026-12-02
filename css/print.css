@@ -1,0 +1,65 @@
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  @page {
+    size: A3 portrait;
+    margin: 10mm;
+  }
+  body{
+    position: relative;
+    top: 0vw;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  header {
+    position: absolute;
+    top: 0;
+    z-index: 5;
+  }
+  .galeria {
+    width: 90vw;
+    height: 90vh;
+    margin: 5vw;
+    padding: 0px;
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .data {
+    position: absolute;
+    bottom: 0px;
+    z-index: 10;
+    grid-template-columns: 1fr 1fr;
+  }
+  .data figure {
+    width: 100%;
+    aspect-ratio: 8 / 5.5;
+    margin: 0;
+    overflow: hidden;
+  }
+  .data figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .data figure:nth-of-type(1) img {
+    object-position: center bottom;
+  }
+  .data figure:nth-of-type(2) img {
+    object-position: center center;
+  }
+  figcaption{
+    display: none;
+  }
+  .galeria_card:hover img {
+    transform: rotateY(0deg);
+}
+.header__h2 {
+  background-color: var(--background);
+}
+}
